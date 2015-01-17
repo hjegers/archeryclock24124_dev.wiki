@@ -1,4 +1,4 @@
-## ### ## # Welcome to the archeryclock wiki!
+Welcome to the ArcheryClock wiki!
 
 See also http://www.archeryclock.com/
 
